@@ -1,0 +1,23 @@
+[package]
+name = "newbie-palworld-webhook"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+reqwest = { version = "0.12", features = ["native-tls-alpn", "cookies", "gzip", "brotli", "deflate"] }
+serde_json = { version = "1.0.134" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1.0.216", features = ["derive"] }
+base64 = { version = "0.22.1" }
+chrono = { version = "0.4.39" }
+string-builder = { version = "0.2.0" }
+crossbeam-channel = "0.5.14"
+ctrlc = "3.4.5"
+
+[dependencies.newbie-discord-webhook]
+path = "../newbie-discord-webhook"
+
+#[target.x86_64-unknown-linux-gnu]
+#linker = "rust-lld.exe"

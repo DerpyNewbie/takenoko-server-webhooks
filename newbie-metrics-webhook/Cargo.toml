@@ -1,0 +1,15 @@
+[package]
+name = "newbie-metrics-webhook"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crossbeam-channel = "0.5.14"
+ctrlc = "3.4.5"
+reqwest = "0.12.9"
+tokio = { version = "1.42.0", features = ["full"] }
+sys-info = "0.9.1"
+chrono = "0.4.39"
+
+[dependencies.newbie-discord-webhook]
+path = "../newbie-discord-webhook"

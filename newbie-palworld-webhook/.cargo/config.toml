@@ -1,0 +1,7 @@
+﻿#[build]
+#target = "x86_64-unknown-linux-gnu"
+[env]
+#OPENSSL_DIR="C:/OpenSSL/"
+#X86_64_UNKNOWN_LINUX_GNU_OPENSSL_LIB_DIR="/c/OpenSSL/"
+#X86_64_UNKNOWN_LINUX_GNU_OPENSSL_INCLUDE_DIR="/c/OpenSSL/"
+TARGET_CC="gcc"
